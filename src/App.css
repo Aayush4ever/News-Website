@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Smooth theme transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply transition-colors duration-300 ease-in-out;
+}
+
+/* Scrollbar styling */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #a1a1aa transparent;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background-color: #a1a1aa;
+}
